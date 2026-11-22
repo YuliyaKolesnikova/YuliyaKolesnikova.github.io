@@ -45,10 +45,10 @@ Key Projects
  • [Fireworks Show (2026)](https://github.com/fireworksshowj/fireworksshowj.github.io)
   
   An engaging and visually stunning web application featuring interactive fireworks, realistic particle physics, and mesmerizing explosions. Click anywhere to launch beautiful fireworks into a starlit night sky. Perfect for celebrations, relaxation, or simply enjoying dazzling visual effects.
-
+  
 <details>
 <summary>Other applications</summary>
- 
+
 - [Snow Globe](https://snowglobej.github.io/)
 - [Aurora Borealis](https://auroraborealisj.github.io/)
 - [Pure Weather](https://pureweather.base44.app/)
