@@ -77,6 +77,7 @@ Key Projects
 - [Pomodoro Timer base44](https://pomodorotimerj.base44.app/)
 - [Habit Tracker](https://habittrackerj.base44.app/)
 - [FlashLearnEnglish](https://flashlearnenglish.base44.app/)
+- [Movie Watchlist](https://moviewatchlist.base44.app/)
 </details>
 
 IT Recruitment Specialist (Technology Focus) 
