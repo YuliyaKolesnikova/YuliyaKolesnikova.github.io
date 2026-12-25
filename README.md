@@ -36,11 +36,11 @@ Key Projects
  
 • [ChristmasTree (2026)](https://github.com/christmastreej/christmastreej.github.io)
 
-  Developed an interactive generative AI experience that allows users to design and customize highly detailed, realistic Christmas trees via natural-language prompts. Implemented advanced prompt-chaining techniques and style-control methods that reduced hallucination by 85% while supporting multiple artistic styles (realistic, cartoon, steampunk, etc.). Deployed as a viral web demo during the 2026 holiday season.
+  An interactive Christmas card for the browser, featuring an animated tree drawn on HTML5 Canvas with twinkling lights, glossy ornaments, a glowing star, and falling snow. Visitors can toggle the snow and lights, add their own ornaments, and play five classic carols. The music is synthesized live with the Web Audio API, layering bells, pads, bass, and sleigh bells with reverb instead of using audio files. Built as a responsive, single-file application in HTML, CSS, and vanilla JavaScript with no external libraries.
 
 • [HappyNewYear2026 (2025)](https://github.com/happynewyear2026/happynewyear2026.github.io)
  
-  Created a multimodal AI celebration tool that generates personalized New Year 2026 greetings, fireworks animations, resolution planners, and predictive “2026 highlights” based on user inputs. Combined structured reasoning prompts, image generation (Stable Diffusion / Flux), and short video synthesis. Achieved 94% user satisfaction in beta testing and widespread social media sharing on January 1, 2026.
+  An animated New Year 2026 greeting page with physics-based fireworks, falling confetti, a twinkling starfield, and a live clock. Tapping any of the eight wishes, from Health to Luck, launches a firework, while the Celebrate button sets off a full burst with extra confetti, a synthesized chime, and vibration on supported devices. Optimized for mobile: particle counts adapt to the device, animations pause when the tab is hidden, and the layout supports landscape mode and notched screens. Built with HTML5 Canvas, CSS, and vanilla JavaScript.
 
  • [Fireworks Show (2026)](https://github.com/fireworksshowj/fireworksshowj.github.io)
   
@@ -77,6 +77,8 @@ Key Projects
 - [Pomodoro Timer base44](https://pomodorotimerj.base44.app/)
 - [Habit Tracker](https://habittrackerj.base44.app/)
 - [FlashLearnEnglish](https://flashlearnenglish.base44.app/)
+- [Movie Watchlist](https://moviewatchlist.base44.app/)
+- [E-Invoice B2B Germany](https://erechnungj.github.io/)
 </details>
 
 IT Recruitment Specialist (Technology Focus) 
@@ -93,9 +95,9 @@ Skills:
  
 • Prompt Engineering (chain-of-thought, tree-of-thought, few-shot, ReAct, multimodal)
 
-• AI Prototyping (LangChain, LlamaIndex, Vercel AI SDK, Hugging Face)
+• AI Prototyping (Base44, Lovable, Vercel AI SDK, Hugging Face)
 
-• Large Language Models (GPT-6.3 Claude Opus 5.6, Grok 4.3, Gemini 4 Neon)
+• Large Language Models (GPT-6.3, Claude Opus 5.6, Grok 4.3, Gemini 4 Neon)
 
 • Domains: Software Engineering, Machine Learning, Cloud & DevOps, Cybersecurity
 
@@ -109,10 +111,10 @@ Stakeholder communication, requirements translation, cross-functional collaborat
 
 Education
 
-Borys Grinchenko Kyiv Metropolitan University: Kyiv, Kyiv City, UA - 2025
+Borys Grinchenko Kyiv Metropolitan University: Kyiv, Kyiv City, UA 2025-2026
 
 
-Certificates:
+Сertificates:
 
 [Advanced Prompt Engineering Techniques](https://www.linkedin.com/learning/certificates/ba8790f7c19b16c1998e5856ac51e406329611f712cb15680d8c8feb88e7c74d?trk=share_certificate)
 
