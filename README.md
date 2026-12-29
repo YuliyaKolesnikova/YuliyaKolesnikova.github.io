@@ -8,8 +8,8 @@ Ingolstadt, Germany
   
 Professional Summary 
  
-Innovative Prompt Engineer and AI Prototype Specialist with 5+ years in IT Recruitment, now building AI-powered products and educational programs. Founder of ShvydkoPereklad translation platform and an AI educator training the next generation to work professionally with neural networks. Combines deep understanding of the tech landscape with hands-on AI expertise to design prompts and prototypes that are technically sound, user-centric, and aligned with real-world business needs.
- 
+Base44 and HTML Web Application Developer building practical tools, interactive experiences, and AI-powered products. Founder of the ShvydkoPereklad translation platform, AI educator, and creator of 30+ web applications, from productivity tools and educational apps to games and animated experiences. Combines a background in psychology, design, and 5+ years of IT recruitment with skills in Base44, HTML/CSS/JavaScript, API integration, interactive UI design, prompt engineering, and AI workflow design to create intuitive, accessible digital solutions.
+
 Professional Experience
   
 Founder and author of [ShvydkoPereklad](https://shvydkopereklad.github.io) May 2026 – Present
